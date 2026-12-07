@@ -1,0 +1,10 @@
+botorch==0.18.1
+gpytorch==1.15.2
+h5py==3.16.0
+linear_operator==0.6.1
+matplotlib==3.10.8
+numpy==2.4.1
+pandas==2.3.3
+pytest==9.0.2
+scipy==1.17.0
+torch==2.9.1
